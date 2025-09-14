@@ -1,0 +1,21 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type User {
+  """id on this user"""
+  ld: Int
+  name: String!
+  email: String!
+  phoneNumber: String
+}
+
+type Users {
+  status: Int!
+  data: [User!]!
+  count: Int!
+}
+
+type Query {
+  getUsers: Users!
+}
